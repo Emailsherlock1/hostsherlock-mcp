@@ -1,5 +1,7 @@
 # HostSherlock MCP (stdio)
 
+[![Emailsherlock1/hostsherlock-mcp MCP server](https://glama.ai/mcp/servers/Emailsherlock1/hostsherlock-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Emailsherlock1/hostsherlock-mcp)
+
 `@hostsherlock/mcp` connects an MCP client that only starts local servers to the HostSherlock MCP server at `https://mcp.hostsherlock.com/v1/mcp`.
 
 It is a relay. It passes each message to the remote server and returns the answer unchanged, so the tools, their descriptions and their results all come from HostSherlock. Setup guide and tool list: https://www.hostsherlock.com/mcp
